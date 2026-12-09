@@ -1,0 +1,13 @@
+defaults:
+  - basic
+  - _self_
+
+basic:
+  prefix: generated/anisotropy
+  save_lhs: false
+  save_rhs: false
+  has_shared_features: false
+  has_node_features: false
+  is_fixed_topology: false
+random_state: 42
+ood: false
